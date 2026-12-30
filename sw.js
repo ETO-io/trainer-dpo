@@ -1,5 +1,12 @@
-const CACHE_NAME = 'fitness-dpo-v4';
-const ASSETS = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './icon.svg'];
+const CACHE_NAME = 'fitness-dpo-v6';
+const ASSETS = [
+  './',
+  './index.html',
+  './manifest.json',
+  './apple-touch-icon.png',
+  './icon-192.png',
+  './icon-512.png'
+];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(
